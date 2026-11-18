@@ -10,7 +10,11 @@
         <!-- Native email validation checking for the '@' character -->
         <input type="email" name="email" placeholder="you@college.edu" required><br><br>
         
+        <!-- Regular expression pattern forcing exactly 10 digits -->
+        <input type="text" name="mobile" placeholder="10-digit mobile" pattern="\d{10}" title="Enter exactly 10 digits" required><br><br>
         
+        
+        <button type="submit">Register</button>
     </form>
 </body>
 </html>
