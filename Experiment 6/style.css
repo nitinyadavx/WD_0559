@@ -71,3 +71,15 @@ old-price {
     text-decoration: line-through;
     display: inline;
 }   
+
+/*add to cart button*/
+.add-cart {
+    background: #0066cc;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 12px;
+}
