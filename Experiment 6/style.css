@@ -17,4 +17,14 @@
 
  /*container*/
  .container{ max-width: 1200px;margin: 0 auto;}
- 
+
+ /*product card*/
+ .product-card{
+     background-color: #fff;
+     padding: 12px;
+     border-radius: 6x;
+     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+     text-align: center;
+     width: 100%;
+     height: auto;
+ }
