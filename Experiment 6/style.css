@@ -47,12 +47,27 @@
 .product-title {
     font-size: 18px;
     font-weight: bold;
-    margin-bottom: 6x;
+    margin-bottom: 6px;
 }
 
 /*product description*/
 .product-desc {
     font-size: 14px;
-    color: #444
+    color: #444;
     margin-bottom: 12px;
 }
+
+/*price row*/
+.price{
+    font-weight: 700;
+    color: #0b6b3a;
+    margin-right: 8px;
+    display: inline;
+}
+
+old-price {
+    font-weight: 700;
+    color: #888;
+    text-decoration: line-through;
+    display: inline;
+}   
