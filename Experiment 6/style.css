@@ -5,3 +5,14 @@
      box-sizing: border-box;
      font-family: 'Poppins', sans-serif;
  }
+
+ /*layout*/
+ .site-header{
+     background-color: #fff;
+     padding: 12px;
+     display:block
+     text-align: center;
+     margin-bottom: 18px;
+ }
+
+ 
