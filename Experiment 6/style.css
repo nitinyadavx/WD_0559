@@ -11,7 +11,7 @@ body {background-color: #f7f8fb; color: #111; padding: 20px;}
 
 /*header*/
 .site-header {
-    background: #222;
+    background-color: #000;
     color: #fff;
     padding: 12px;
     display: block;
@@ -69,7 +69,7 @@ body {background-color: #f7f8fb; color: #111; padding: 20px;}
     display: inline;
 }
 
-old-price {
+.old-price {
     font-weight: 700;
     color: #888;
     text-decoration: line-through;
@@ -77,7 +77,7 @@ old-price {
 }   
 
 /*add to cart button*/
-.add-cart {
+.add-to-cart {
     background: #0066cc;
     color: #fff;
     border: none;
@@ -89,6 +89,25 @@ old-price {
 }
 
 /*Responsive design*/
-@media (max-width: 20px){
+@media (max-width: 600px) {
     .product-image {height: 60px;}
+}
+
+@media print {
+    .add-to-cart {
+        background-color: #0066cc !important;
+        color: #ffffff !important;
+        border: none !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+}
+
+@media print {
+    .site-header {
+        background-color: #000 !important;
+        color: #fff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
 }

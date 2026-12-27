@@ -1,52 +1,94 @@
+
 /* Block Example */
 header {
-  display: block;
-  background: lightgray;
-  padding: 10px;
-  text-align: center;
+    display: block;
+    background-color: lightgray;
+    padding: 10px;
+    text-align: center;
+    color: black;
 }
 
 /* Inline Example */
 header span {
-  display: inline;
-  color: red;
+    display: inline;
+    color: red;
 }
 
 /* Inline-block Navigation */
 .inline-block-menu ul {
-  list-style: none;
-  padding: 0;
+    list-style: none;
+    padding: 0;
 }
 
 .inline-block-menu li {
-  display: inline-block;
-  margin-right: 10px;
+    display: inline-block;
+    margin-right: 10px;
 }
 
 .inline-block-menu a {
-  text-decoration: none;
-  padding: 5px;
-  background: lightblue;
+    text-decoration: none;
+    padding: 5px;
+    background-color: lightblue;
+    color: black;
 }
 
 /* Float Navigation */
 .float-menu ul {
-  list-style: none;
-  padding: 0;
+    list-style: none;
+    padding: 0;
 }
 
 .float-menu li {
-  float: left;
-  margin-right: 10px;
+    float: left;
+    margin-right: 10px;
 }
 
 .float-menu a {
-  text-decoration: none;
-  padding: 5px;
-  background: lightgreen;
+    text-decoration: none;
+    padding: 5px;
+    background-color: lightgreen;
+    color: black;
 }
 
 /* Clear Example */
 .clear {
-  clear: both;
+    clear: both;
+}
+
+/* Print Settings */
+@media print {
+
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    body {
+        background-color: white !important;
+        color: black !important;
+    }
+
+    header {
+        display: block !important;
+        background-color: lightgray !important;
+        color: black !important;
+    }
+
+    header span {
+        color: red !important;
+    }
+
+    .inline-block-menu a {
+        background-color: lightblue !important;
+        color: black !important;
+    }
+
+    .float-menu a {
+        background-color: lightgreen !important;
+        color: black !important;
+    }
+
+    .clear {
+        clear: both !important;
+    }
 }

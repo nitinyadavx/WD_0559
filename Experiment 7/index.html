@@ -1,78 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Experiment - Flexbox Student Profile Card</title>
- <style>
-  body{
-    font-family: Arial, sans-serif;
-    margin: 20px;
-    background: #f9f9f9;
-  }
-
-  h2{text-align: center;}
-
-  .container{
-    display: flex;            /* Flexbox container */
-    flex-direction: row;      /* Arrange in a row */
-    justify-content: center;  /* Center horizontally */
-    align-items: center;      /* Align vertically */
-    gap: 20px;                /* Space between cards */
-    flex-wrap: wrap;          /* Wrap to next line if needed */
-  }
-
-  .card{
-    background: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    width: 220px;
-    text-align: center;
-    padding: 16px;
-  }
-
-  .avatar{
-    width: 70px; height: 70px;
-    background: #007bff; color: #fff;
-    border-radius: 50%;
-    display: flex; justify-content: center; align-items: center;
-    font-size: 20px; margin: 0 auto 12px;
-  }
-
-  .name{ font-weight: bold; font-size: 18px; }
-
-  .detail{ font-size: 14px; color: #555; margin: 2px 0; }
- </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navigation Menu</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
- <h2>Student Profile Cards</h2>
+    <!-- Block Example -->
+    <header>
+        My <span>Website</span> Navigation
+    </header>
 
- <div class="container">
-  <div class="card">
-    <div class="avatar">JK</div>
-    <div class="name">Jeet Kumar</div>
-    <div class="detail">B.Tech - CSE</div>
-    <div class="detail">Roll No: 21CS1007</div>
-    <div class="detail">1st Year</div>
-  </div>
+    <!-- Inline-block Example -->
+    <nav class="inline-block-menu">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
 
-  <div class="card">
-    <div class="avatar">AR</div>
-    <div class="name">Asha Rani</div>
-    <div class="detail">B.Tech - IT</div>
-    <div class="detail">Roll No: 21IT1012</div>
-    <div class="detail">1st Year</div>
-  </div>
+    <!-- Float and Clear Example -->
+    <nav class="float-menu">
+        <ul>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#">Profile</a></li>
+            <li><a href="#">Messages</a></li>
+            <li><a href="#">Logout</a></li>
+        </ul>
 
-  <div class="card">
-    <div class="avatar">RK</div>
-    <div class="name">Rohit Kumar</div>
-    <div class="detail">B.Tech - ECE</div>
-    <div class="detail">Roll No: 21EC1009</div>
-    <div class="detail">1st Year</div>
-  </div>
- </div>
+        <div class="clear"></div>
+    </nav>
 
 </body>
 </html>
