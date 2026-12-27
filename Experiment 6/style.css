@@ -7,8 +7,12 @@
 }
 
 /*layout*/
+body {background-color: #f7f8fb; color: #111; padding: 20px;}
+
+/*header*/
 .site-header {
-    background-color: #fff;
+    background: #222;
+    color: #fff;
     padding: 12px;
     display: block;
     text-align: center;
