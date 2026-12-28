@@ -1,0 +1,126 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Login Container */
+.login-container {
+    width: 320px;
+    padding: 30px;
+    background: #ffffff;
+    border: 2px solid #d1d5db;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Profile Icon */
+.profile-icon {
+    width: 65px;
+    height: 65px;
+    background: #5685ed;
+    border: 2px solid #3869d5;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    position: relative;
+}
+
+/* Avatar Head */
+.avatar-head {
+    width: 15px;
+    height: 15px;
+    background: #ffffff;
+    border-radius: 50%;
+    position: absolute;
+    top: 12px;
+    left: 25px;
+}
+
+/* Avatar Body */
+.avatar-body {
+    width: 35px;
+    height: 19px;
+    background: #ffffff;
+    border-radius: 20px 20px 12px 12px;
+    position: absolute;
+    bottom: 9px;
+    left: 15px;
+}
+
+/* Heading */
+h2 {
+    color: #34495e;
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+/* Input Field Container */
+.input-box {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border: 1.5px solid #bfc5ce;
+    border-radius: 7px;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+/* Input Icons */
+.input-box span {
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+/* Input Fields */
+.input-box input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #34495e;
+}
+
+/* Login Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #5685ed;
+    color: #ffffff;
+    border: 1px solid #3869d5;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Button Hover Effect */
+button:hover {
+    background: #3869d5;
+}
+
+/* Forgot Password Link */
+a {
+    display: block;
+    margin-top: 15px;
+    color: #5685ed;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* Link Hover Effect */
+a:hover {
+    text-decoration: underline;
+}
