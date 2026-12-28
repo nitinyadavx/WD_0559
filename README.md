@@ -22,7 +22,6 @@
 
   <p>
     <a href="https://github.com/nitinyadavx/WD_0559"><b>Repository</b></a> &nbsp;•&nbsp;
-    <a href="#experiments"><b>Experiments</b></a> &nbsp;•&nbsp;
     <a href="#local-setup"><b>Setup</b></a> &nbsp;•&nbsp;
     <a href="#learning-outcomes"><b>Learning Outcomes</b></a>
   </p>
@@ -59,10 +58,10 @@ WD_0559/
 ├── Experiment 4/           # Tabular data representation using HTML tables
 ├── Experiment 5/           # Building interactive HTML forms and input validation
 ├── Experiment 6/           # Advanced layouts and multimedia embedding
-├── Experiment 7/           # Advanced layouts and multimedia embedding
-├── Experiment 8/           # Advanced layouts and multimedia embedding
-├── Experiment 9/           # Advanced layouts and multimedia embedding
-├── Experiment 10/           # Advanced layouts and multimedia embedding
+├── Experiment 7/           # Design a simple navigation menu
+├── Experiment 8/           # Design layout using flexbox
+├── Experiment 9/           # Responsive Product Grid Webpage
+├── Experiment 10/          # Navbar for E-Commerce website
 └── README.md               # Repository documentation and index
 ```
 
