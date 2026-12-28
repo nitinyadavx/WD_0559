@@ -51,6 +51,7 @@ The core objective is to transition from theoretical concepts to production-read
 
 ```text
 WD_0559/
+├── Assignments/            # Completion of college aasignment
 ├── Exams/                  # Mid-term and practical exam submissions
 ├── Experiment 1/           # Introduction to basic HTML tags and document structure
 ├── Experiment 2/           # Text formatting, lists, and semantic elements
@@ -58,26 +59,14 @@ WD_0559/
 ├── Experiment 4/           # Tabular data representation using HTML tables
 ├── Experiment 5/           # Building interactive HTML forms and input validation
 ├── Experiment 6/           # Advanced layouts and multimedia embedding
+├── Experiment 7/           # Advanced layouts and multimedia embedding
+├── Experiment 8/           # Advanced layouts and multimedia embedding
+├── Experiment 9/           # Advanced layouts and multimedia embedding
+├── Experiment 10/           # Advanced layouts and multimedia embedding
 └── README.md               # Repository documentation and index
 ```
 
 <br />
-
-## 🧪 Experiments
-
-> **Note:** This table is automatically updated via GitHub Actions whenever a new experiment folder is committed.
-
-<!-- EXPERIMENTS:START -->
-| Experiment | Folder |
-|---|---|
-| **Exams** | [Browse ↗](./Exams/) |
-| **Experiment 1** | [Browse ↗](./Experiment%201/) |
-| **Experiment 2** | [Browse ↗](./Experiment%202/) |
-| **Experiment 3** | [Browse ↗](./Experiment%203/) |
-| **Experiment 4** | [Browse ↗](./Experiment%204/) |
-| **Experiment 5** | [Browse ↗](./Experiment%205/) |
-| **Experiment 6** | [Browse ↗](./Experiment%206/) |
-<!-- EXPERIMENTS:END -->
 
 <br />
 
