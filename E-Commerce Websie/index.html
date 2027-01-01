@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Online Shopping | ShopKart</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <header class="header">
+    <input type="checkbox" id="menu" class="menu-check">
+    <div class="topbar">
+      <label for="menu" class="menu-btn" aria-label="Menu">&#9776;</label>
+      <a class="logo" href="https://github.com/nitinyadavx/WD_0559">Shop<span>Kart</span></a>
+      <form class="search" action="index.html">
+        <input type="search" placeholder="Search for products, brands and more" aria-label="Search">
+        <button type="submit">Search</button>
+      </form>
+      <div class="actions">
+        <a href="pages/login.html">Sign in</a>
+        <a href="pages/cart.html">&#128722; Cart <b>2</b></a>
+      </div>
+    </div>
+    <nav class="nav"><a href="index.html#deals">Today's Deals</a><a href="index.html#deals">Mobiles</a><a href="index.html#deals">Electronics</a><a href="index.html#deals">Fashion</a><a href="index.html#deals">Home &amp; Kitchen</a></nav>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="slide s1" id="s1"><div><h2>Year End Sale</h2><p>Up to 60% off on top picks</p><a class="btn" href="#deals">Shop now</a></div><img src="assets/images/headphones.svg" alt=""></div>
+      <div class="slide s2" id="s2"><div><h2>New Mobiles</h2><p>Starting at &#8377;14,999</p><a class="btn" href="#deals">Shop now</a></div><img src="assets/images/phone.svg" alt=""></div>
+      <div class="slide s3" id="s3"><div><h2>Fashion Week</h2><p>T-shirts from &#8377;399</p><a class="btn" href="#deals">Shop now</a></div><img src="assets/images/shirt.svg" alt=""></div>
+    </section>
+    <p class="hint">Swipe or scroll the banner for more offers</p>
+    <input type="radio" name="cat" id="f-all" class="filter" checked>
+    <input type="radio" name="cat" id="f-mobiles" class="filter">
+    <input type="radio" name="cat" id="f-electronics" class="filter">
+    <input type="radio" name="cat" id="f-fashion" class="filter">
+    <input type="radio" name="cat" id="f-home" class="filter">
+    <section class="categories">
+      <label for="f-all"><img src="assets/images/bag.svg" alt="">All</label>
+      <label for="f-mobiles"><img src="assets/images/phone.svg" alt="">Mobiles</label>
+      <label for="f-electronics"><img src="assets/images/laptop.svg" alt="">Electronics</label>
+      <label for="f-fashion"><img src="assets/images/shirt.svg" alt="">Fashion</label>
+      <label for="f-home"><img src="assets/images/lamp.svg" alt="">Home</label>
+    </section>
+    <section class="panel" id="deals">
+      <h2>Deals of the Day</h2>
+      <div class="grid">
+      <article class="card mobiles">
+        <a href="pages/product.html"><img src="assets/images/phone.svg" alt="Nova X5 Smartphone 128GB"></a>
+        <h3>Nova X5 Smartphone 128GB</h3>
+        <span class="rating">4.4 &#9733;</span>
+        <p><strong>&#8377;14,999</strong> <del>&#8377;19,999</del> <em>25% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      <article class="card electronics">
+        <a href="pages/product.html"><img src="assets/images/laptop.svg" alt="AeroBook 14 Laptop"></a>
+        <h3>AeroBook 14 Laptop</h3>
+        <span class="rating">4.3 &#9733;</span>
+        <p><strong>&#8377;42,990</strong> <del>&#8377;55,990</del> <em>23% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      <article class="card electronics">
+        <a href="pages/product.html"><img src="assets/images/headphones.svg" alt="BassPro Wireless Headphones"></a>
+        <h3>BassPro Wireless Headphones</h3>
+        <span class="rating">4.2 &#9733;</span>
+        <p><strong>&#8377;1,999</strong> <del>&#8377;3,999</del> <em>50% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      <article class="card electronics">
+        <a href="pages/product.html"><img src="assets/images/watch.svg" alt="FitTrack Smart Watch"></a>
+        <h3>FitTrack Smart Watch</h3>
+        <span class="rating">4.1 &#9733;</span>
+        <p><strong>&#8377;2,499</strong> <del>&#8377;5,999</del> <em>58% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      <article class="card fashion">
+        <a href="pages/product.html"><img src="assets/images/shoe.svg" alt="SprintMax Running Shoes"></a>
+        <h3>SprintMax Running Shoes</h3>
+        <span class="rating">4.0 &#9733;</span>
+        <p><strong>&#8377;1,299</strong> <del>&#8377;2,599</del> <em>50% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      <article class="card fashion">
+        <a href="pages/product.html"><img src="assets/images/shirt.svg" alt="Cotton Regular Fit T-Shirt"></a>
+        <h3>Cotton Regular Fit T-Shirt</h3>
+        <span class="rating">4.2 &#9733;</span>
+        <p><strong>&#8377;399</strong> <del>&#8377;999</del> <em>60% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      <article class="card home">
+        <a href="pages/product.html"><img src="assets/images/lamp.svg" alt="GlowNest Table Lamp"></a>
+        <h3>GlowNest Table Lamp</h3>
+        <span class="rating">4.5 &#9733;</span>
+        <p><strong>&#8377;799</strong> <del>&#8377;1,499</del> <em>46% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      <article class="card fashion">
+        <a href="pages/product.html"><img src="assets/images/bag.svg" alt="UrbanPack 30L Backpack"></a>
+        <h3>UrbanPack 30L Backpack</h3>
+        <span class="rating">4.3 &#9733;</span>
+        <p><strong>&#8377;899</strong> <del>&#8377;1,999</del> <em>55% off</em></p>
+        <a class="btn" href="pages/cart.html">Add to Cart</a>
+      </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><h4>About</h4><a href="#">About Us</a><a href="#">Careers</a></div>
+      <div><h4>Help</h4><a href="#">Payments</a><a href="#">Shipping</a></div>
+      <div><h4>Policy</h4><a href="#">Returns</a><a href="#">Privacy</a></div>
+      <div><h4>Contact</h4><a href="#">support@shopkart.example</a></div>
+    </div>
+    <a href="https://github.com/nitinyadavx/WD_0559" target="_blank"><p>&copy; 2026 ShopKart. Demo project.</a></p>
+  </footer>
+</body>
+</html>

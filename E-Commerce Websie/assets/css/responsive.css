@@ -1,0 +1,26 @@
+/* Tablet */
+@media (max-width:900px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .cart,.product{grid-template-columns:1fr}
+}
+/* Mobile */
+@media (max-width:640px){
+  .topbar{flex-wrap:wrap;gap:10px}
+  .menu-btn{display:block;font-size:1.5rem;cursor:pointer}
+  .logo{margin-right:auto}
+  .search{order:3;flex-basis:100%}
+  .actions{gap:10px;font-size:.9rem}
+  .nav{display:none;flex-direction:column;gap:10px}
+  .menu-check:checked~.nav{display:flex}
+  .container{padding:10px}
+  .panel{padding:14px}
+  .slide{padding:20px}
+  .slide h2{font-size:1.4rem}
+  .slide img{width:100px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .card{padding:8px}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:360px){
+  .grid{grid-template-columns:1fr}
+}
